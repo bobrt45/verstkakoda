@@ -1,0 +1,167 @@
+body,
+html {
+	font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+.wrapper {
+	min-height: 100%;
+	overflow: hidden;
+
+	display: flex;
+	flex-direction: column;
+}
+
+.content {
+	flex: 1 0 auto;
+}
+
+.container {
+	max-width: 960px;
+	margin: 0px auto;
+	padding: 0 4% 0 4%;
+}
+
+.search__body input {
+	margin-top: 3%;
+	padding-top: 1%;
+	width: 100%;
+	height: 30px;
+	border-bottom: 1px solid #75757552;
+	background-color: transparent;
+}
+
+.restaurants__title {
+	padding-top: 5%;
+	padding-bottom: 1.5%;
+	font-size: 22px;
+	line-height: 34px;
+}
+
+.restaurants__cards {
+	padding-bottom: 7%;
+}
+
+.restaurants__body {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+	align-items: center;
+	margin: 0 -5px;
+}
+
+.card-block {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	padding-bottom: 5%;
+	height: 100%;
+	margin: 0 5px;
+}
+
+.card-block a {
+	color: black;
+	text-decoration: none;
+}
+
+.restaurants__card_lable {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	margin-top: 7%;
+}
+
+.resaturants__name {
+	font-size: 16px;
+	line-height: 24px;
+}
+
+.resaturants__type-food {
+	font-size: 14px;
+	line-height: 21px;
+	color: #626262;
+}
+
+.resaturants__time {
+	font-size: 13px;
+	line-height: 21px;
+}
+
+::-webkit-input-placeholder {
+	color: #75757581;
+	opacity: 1;
+}
+
+
+::-moz-placeholder {
+	color: #75757581;
+	opacity: 1;
+}
+
+
+:-moz-placeholder {
+	color: #75757581;
+	opacity: 1;
+}
+
+
+:-ms-input-placeholder {
+	color: #75757581;
+	opacity: 1;
+}
+
+
+@media(max-width: 680px) {
+	.card-block {
+		width: 20em;
+		justify-content: center;
+	}
+
+	.card-block img {
+		width: 100%;
+	}
+}
+
+.restaurants__body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0; 
+}
+
+.card-block {
+    width: 31%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 40px;
+}
+
+.restaurants__card_img img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.restaurants__card_lable {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+@media (max-width: 900px) {
+    .card-block {
+        width: 48%;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 680px) {
+    .card-block {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+    
+    .restaurants__title {
+        text-align: center;
+    }
+}
